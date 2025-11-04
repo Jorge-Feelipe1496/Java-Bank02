@@ -47,4 +47,4 @@ As imagens do funcionamento da aplicação estão disponíveis na pasta [`/image
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/nome-do-repositorio.git
+ https://github.com/Jorge-Feelipe1496/Java-Bank02.git
